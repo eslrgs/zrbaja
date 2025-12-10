@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data directories
+data/*
+!data/.gitkeep
+
+# detritalpy output directory
+Output/
+!Output/.gitkeep
+
+# Local archive
+archive
+
+# Other file
+.DS_Store
+
+# Ruff
+.ruff_cache

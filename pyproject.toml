@@ -1,0 +1,37 @@
+[project]
+name = "zrbaja"
+version = "0.1.0"
+description = "Zircon data analysis for Baja California, 2018-2022"
+requires-python = ">=3.12"
+dependencies = [
+    "detritalpy",
+    "pandas",
+    "matplotlib",
+    "numpy<2",
+    "seaborn",
+    "scipy",
+    "openpyxl",
+    "jupyter>=1.1.1",
+    "ipykernel>=7.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+ignore = []
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.5.0",
+    "ruff>=0.14.8",
+]
